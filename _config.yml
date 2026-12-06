@@ -7,7 +7,7 @@ first_name: Nisarga
 middle_name: 
 last_name: Kadam
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+    Email is the best way to reach me. I'm happy to chat about fairness, interpretability, and responsible AI.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Master's in Computer Science student at Hunter College, working on AI fairness and interpretability, specifically measuring bias in large language models.
 footer_text: >
