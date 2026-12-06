@@ -6,7 +6,7 @@ subtitle: MA student in Computer Science at Hunter College · New York, NY
 
 profile:
   align: right
-  image: pfp.jpg
+  image: pfp.png
   image_circular: false
   more_info: >
     <p>AI fairness · interpretability · responsible AI</p>
