@@ -2,33 +2,27 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: MA student in Computer Science at <a href='https://hunter.cuny.edu'>Hunter College, CUNY</a> · New York, NY
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>AI fairness · interpretability · responsible AI</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # turn on once you have entries marked selected={true} in papers.bib
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false # turn on later for news like "Presenting at Queer in AI, NeurIPS 2026"
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false # turn on once you've written a post
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I'm an MA student in Computer Science at Hunter College (CUNY), advised by Savannah Thais. I study bias and fairness in large language models, with a focus on intersectionality: how models treat people at the crossings of race, gender, class, sexuality, and appearance, rather than one identity at a time. My thesis, Beyond the Single-Axis Framework: Intersectionality and Implicit Bias in LLMs, extends the BBQ benchmark with intersectional categories. Before graduate school, I worked in data analytics and founded a generative-AI fashion brand, which is where my interest in how AI systems affect real people began. I'm applying to PhD programs for Fall 2027.
