@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: MA student in Computer Science at <a href='https://hunter.cuny.edu'>Hunter College, CUNY</a> · New York, NY
+subtitle: MA student in Computer Science at <a href='https://hunter.cuny.edu'Hunter College, CUNY</a> · New York, NY
 
 profile:
   align: right
